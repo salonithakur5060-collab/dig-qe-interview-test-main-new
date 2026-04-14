@@ -7,5 +7,5 @@ Feature: The Internet Guinea Pig Website
 
     Examples:
       | username | password | message                                                |
-      | admin    | admin    | Congratulations! You must have the proper credentials. |
       | foo      | bar      | not authorized                                         |
+      | admin    | admin    | Congratulations! You must have the proper credentials. |

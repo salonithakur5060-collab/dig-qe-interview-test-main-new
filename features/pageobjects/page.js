@@ -10,7 +10,7 @@ export default class Page {
       "Basic Auth": "basic_auth",
       Checkboxes: "checkboxes",
       Dropdown: "dropdown",
-      inputs: "inputs",
+      // inputs: "inputs",
 
       "A/B Testing": "abtest",
       "Add/Remove Elements": "add_remove_elements/",
@@ -68,7 +68,7 @@ export default class Page {
    * Opens a sub page of the page
    * @param path path of the sub page (e.g. /path/to/page.html)
    */
-  open(path = "") {
+   open(path = "") {
     if (path in this.paths) return this.open(this.paths[path]);
     return browser.url(`${this.base}/${path}`);
   }

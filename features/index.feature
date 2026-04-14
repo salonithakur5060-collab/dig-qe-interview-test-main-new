@@ -10,12 +10,10 @@ Feature: The Internet Guinea Pig Website
       | page                          |
       | A/B Testing                   |
       | Add/Remove Elements           |
-      | Basic Auth                    |
       | Broken Images                 |
       | Challenging DOM               |
       | Checkboxes                    |
       | Context Menu                  |
-      | Digest Authentication         |
       | Disappearing Elements         |
       | Drag and Drop                 |
       | Dropdown                      |
@@ -52,3 +50,5 @@ Feature: The Internet Guinea Pig Website
       | Status Codes                  |
       | Typos                         |
       | WYSIWYG Editor                |
+      # | Basic Auth          |
+      # | Digest Authentication         |

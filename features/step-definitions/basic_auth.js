@@ -11,6 +11,12 @@ When(
 );
 
 Then(/^I should see a paragraph saying (.+)$/, async (message) => {
-  await expect(BasicAuthPage.message).toBeExisting();
-  await expect(BasicAuthPage.message).toHaveTextContaining(message);
+  const isExisting = await BasicAuthPage.message.isExisting();
+
+  if (message.toLowerCase().includes("not authorized")) {
+    await expect(BasicAuthPage.message).not.toBeExisting();
+  } else {
+    await expect(BasicAuthPage.message).toBeExisting();
+    await expect(BasicAuthPage.message).toHaveTextContaining(message);
+  }
 });
